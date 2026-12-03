@@ -2,6 +2,17 @@
 
 Entries are only added when a tracked SEO element (title, meta description, H1/H2, canonical, meta robots, Open Graph tags, or schema.org types) actually changes. No entry = no change that day.
 
+## 2026-12-03
+
+- **H3 headings changed**: 4 of 10 homepage H3 snippets differ from the 2026-12-02 snapshot (these are rotating "featured document" preview blurbs, not a static site element):
+  - "Question 75 A client who has taken levothyroxine daily for hypothyroidism" → "Question 4 05 05 pts The view of the world that assumes only the natural world"
+  - "mental status changes neuromuscular excitability hyperreflexia clonus tremors" → "Question 6 05 05 pts A change in an individuals behavior with a change in"
+  - "ATI_RN_Pharmacology_2026_Proctored_Exam_NGN_Level3.docx" → "Question 15 05 05 pts Requires the thorough and accurate description of"
+  - "Question 75 A nurse is providing discharge teaching for a client starting" → "M6_ Foundational Terminology Cumulative Assessment_ SPE 563_ Phil Foundation ABA in Ed (2026 Summer"
+- **H4 headings changed**: 4 of 6 homepage H4 snippets differ from the 2026-12-02 snapshot (these are rotating "course code" labels tied to the same featured-document carousel, not a static site element):
+  - "NURS 101" → "SPE 563" (×4)
+- All other tracked fields (title, meta description, canonical, meta robots, H1, H2, H5–H6, Open Graph tags, Twitter tags, schema.org types, hreflang, mixed content) were unchanged.
+
 ## 2026-12-02
 
 - **H3 headings changed**: 4 of 10 homepage H3 snippets differ from the 2026-12-01 snapshot (these are rotating "featured document" preview blurbs, not a static site element):
