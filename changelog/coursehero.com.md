@@ -2,6 +2,15 @@
 
 Entries are only added when a tracked SEO element (title, meta description, H1/H2, canonical, meta robots, Open Graph tags, or schema.org types) actually changes. No entry = no change that day.
 
+## 2026-12-06
+
+- **H3 headings changed**: 4 of 10 homepage H3 snippets differ from the 2026-12-05 snapshot (these are rotating "featured document" preview blurbs, not a static site element):
+  - "95 most likely diagnosis A Tension B Migraine C Cluster D Analgesic rebound" → "You do a careful lymphatic examination and notice some scattered small mobile"
+  - "Dakota is a 14 year old boy who just noticed a rash at his ankles There is no" → "Which of the following synovial joints would be an example of a condylar joint A"
+  - "Mrs Adams would like to begin an exercise program and was told to exercise as" → "Mr Curtiss has a history of obesity diabetes osteoarthritis of the knees HTN and"
+  - "57 When you palpate the pulse what do you expect to feel A Large amplitude" → "74 You should suspect a visual problem because there is no writing on one half"
+- All other tracked fields (title, meta description, canonical, meta robots, H1, H2, H4–H6, Open Graph tags, Twitter tags, schema.org types, hreflang, mixed content) were unchanged.
+
 ## 2026-12-05
 
 - **H3 headings changed**: 4 of 10 homepage H3 snippets differ from the 2026-12-04 snapshot (these are rotating "featured document" preview blurbs, not a static site element):
