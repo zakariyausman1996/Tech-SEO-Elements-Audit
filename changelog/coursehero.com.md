@@ -2,6 +2,18 @@
 
 Entries are only added when a tracked SEO element (title, meta description, H1/H2, canonical, meta robots, Open Graph tags, or schema.org types) actually changes. No entry = no change that day.
 
+## 2026-12-07
+
+- **H3 headings changed**: 4 of 10 homepage H3 snippets differ from the 2026-12-06 snapshot (these are rotating "featured document" preview blurbs, not a static site element):
+  - "You do a careful lymphatic examination and notice some scattered small mobile" → "Question 89 40 A client with suspected intussusception presents with which"
+  - "Which of the following synovial joints would be an example of a condylar joint A" → "ATI RN ADULT MEDICAL SURGICAL EDITION 12.0 ACTUAL EXAM 2026 - Complete Test Bank Chapters 1-69 - 200"
+  - "Mr Curtiss has a history of obesity diabetes osteoarthritis of the knees HTN and" → "A Polyuria and hypernatremia B Oliguria and hyponatremia 63 C Polyuria and"
+  - "74 You should suspect a visual problem because there is no writing on one half" → "Question 48 A 60 year old male with a history of long standing hypertension"
+- **H4 headings changed**: 4 of 6 homepage H4 snippets differ from the 2026-12-06 snapshot (these are rotating "course code" labels tied to the same featured-document carousel, not a static site element):
+  - "NR 509" → "WGU D440" (×3)
+  - "NR 509" → "NURS 1140"
+- All other tracked fields (title, meta description, canonical, meta robots, H1, H2, H5–H6, Open Graph tags, Twitter tags, schema.org types, hreflang, mixed content) were unchanged.
+
 ## 2026-12-06
 
 - **H3 headings changed**: 4 of 10 homepage H3 snippets differ from the 2026-12-05 snapshot (these are rotating "featured document" preview blurbs, not a static site element):
