@@ -2,6 +2,20 @@
 
 Entries are only added when a tracked SEO element (title, meta description, H1/H2, canonical, meta robots, Open Graph tags, or schema.org types) actually changes. No entry = no change that day.
 
+## 2026-12-22
+
+- **H3 headings changed**: 4 of 10 homepage H3 snippets differ from the 2026-12-21 snapshot (these are rotating "featured document" preview blurbs, not a static site element):
+  - "A 11 CHE 131 Final Exam Fall 2025 Form 1A 15 43 Which of the following species" → "Scoring Guide AP U S H 6 MCQ 3 Page 42 of 104 AP US History 74 Which of the"
+  - "A 7 CHE 131 Final Exam Fall 2025 Form 1A 11 28 The following nuclear reaction" → "Scoring Guide AP U S H 6 MCQ 3 Page 26 of 104 AP US History The union membership"
+  - "PV nRT rate kN B 3 CHE 131 Final Exam Fall 2025 Form 1A þƒfi² J O² 67 blμ²" → "Scoring Guide AP U S H 6 MCQ 3 AP US History Page 23 of 104 43 Which of the"
+  - "C O ₂ is paramagnetic because it contains two unpaired electrons in π" → "Which of the following developments in the late nineteenth century most directly"
+- **H4 headings changed**: 4 of 6 homepage H4 snippets differ from the 2026-12-21 snapshot (these are rotating "course code" labels tied to the same featured-document carousel, not a static site element):
+  - "CHE 131" → "AP US HIST APUSH"
+  - "CHE 131" → "AP US HIST APUSH"
+  - "CHE 131" → "AP US HIST APUSH"
+  - "CHE 131" → "AP US HIST APUSH"
+- All other tracked fields (title, meta description, canonical, meta robots, H1, H2, H5–H6, Open Graph tags, Twitter tags, schema.org types, hreflang, mixed content) were unchanged.
+
 ## 2026-12-21
 
 - **H3 headings changed**: 4 of 10 homepage H3 snippets differ from the 2026-12-20 snapshot (these are rotating "featured document" preview blurbs, not a static site element):
