@@ -2,6 +2,20 @@
 
 Entries are only added when a tracked SEO element (title, meta description, H1/H2, canonical, meta robots, Open Graph tags, or schema.org types) actually changes. No entry = no change that day.
 
+## 2026-12-23
+
+- **H3 headings changed**: 4 of 10 homepage H3 snippets differ from the 2026-12-22 snapshot (these are rotating "featured document" preview blurbs, not a static site element):
+  - "Scoring Guide AP U S H 6 MCQ 3 Page 42 of 104 AP US History 74 Which of the" → "Research on Negative Contact demonstrates that negative intergroup encounters"
+  - "Scoring Guide AP U S H 6 MCQ 3 Page 26 of 104 AP US History The union membership" → "In the Police Chief Study by Uhlmann and Cohen male participants evaluating"
+  - "Scoring Guide AP U S H 6 MCQ 3 AP US History Page 23 of 104 43 Which of the" → "36 In the large scale adversarial collaboration on implicit racial attitudes"
+  - "Which of the following developments in the late nineteenth century most directly" → "22 Sidanius and Prattos Social Dominance Theory SDT criticizes Social Identity"
+- **H4 headings changed**: 4 of 6 homepage H4 snippets differ from the 2026-12-22 snapshot (these are rotating "course code" labels tied to the same featured-document carousel, not a static site element):
+  - "AP US HIST APUSH" → "PSYC 331"
+  - "AP US HIST APUSH" → "PSYC 331"
+  - "AP US HIST APUSH" → "PSYC 331"
+  - "AP US HIST APUSH" → "PSYC 331"
+- All other tracked fields (title, meta description, canonical, meta robots, H1, H2, H5–H6, Open Graph tags, Twitter tags, schema.org types, hreflang, mixed content) were unchanged.
+
 ## 2026-12-22
 
 - **H3 headings changed**: 4 of 10 homepage H3 snippets differ from the 2026-12-21 snapshot (these are rotating "featured document" preview blurbs, not a static site element):
