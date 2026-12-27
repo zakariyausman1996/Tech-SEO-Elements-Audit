@@ -2,6 +2,18 @@
 
 Entries are only added when a tracked SEO element (title, meta description, H1/H2, canonical, meta robots, Open Graph tags, or schema.org types) actually changes. No entry = no change that day.
 
+## 2026-12-27
+
+- **H3 headings changed**: 4 of 10 homepage H3 snippets differ from the 2026-12-26 snapshot (these are rotating "featured document" preview blurbs, not a static site element):
+  - "Scoring Guide AP U S H 6 MCQ 3 AP US History Page 97 of 104 163 The ideas" → "A nurse is assigned to a client whose values trigger a strong personal reaction"
+  - "Scoring Guide AP U S H 6 MCQ 3 AP US History Page 39 of 104 69 The governments" → "PN3001_Practice_Questions_02_Ethics_and_Professional_Practice.docx"
+  - "CCK promotes A Appetite suppression only B Bile secretion and pancreatic enzyme" → "55 A nurse is unsure whether a skill is within their level of competence Which"
+  - "MBN10_50_Question_Answered_Study_Quiz.docx" → "A nurse discusses cannabis consent but does not chart it What is missing A A"
+- **H4 headings changed**: 4 of 6 homepage H4 snippets differ from the 2026-12-26 snapshot (these are rotating "course code" labels tied to the same featured-document carousel, not a static site element):
+  - "AP US HIST APUSH" → "PN 3001" (×2)
+  - "NUSCTX 10" → "PN 3001" (×2)
+- All other tracked fields (title, meta description, canonical, meta robots, H1, H2, H5–H6, Open Graph tags, Twitter tags, schema.org types, hreflang, mixed content) were unchanged.
+
 ## 2026-12-26
 
 - **H3 headings changed**: 4 of 10 homepage H3 snippets differ from the 2026-12-25 snapshot (these are rotating "featured document" preview blurbs, not a static site element):
