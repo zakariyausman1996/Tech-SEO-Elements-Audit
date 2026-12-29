@@ -2,6 +2,19 @@
 
 Entries are only added when a tracked SEO element (title, meta description, H1/H2, canonical, meta robots, Open Graph tags, or schema.org types) actually changes. No entry = no change that day.
 
+## 2026-12-29
+
+- **H3 headings changed**: 4 of 10 homepage H3 snippets differ from the 2026-12-28 snapshot (these are rotating "featured document" preview blurbs, not a static site element):
+  - "Exam 1_ Simulation - ISYE-6644-OAN_O01_Q_ASY.pdf" → "136 The excerpt best illustrates which of the following developments in the late"
+  - "Transcript Judith.pdf" → "Scoring Guide AP U S H 6 MCQ 3 Page 38 of 104 AP US History We struck at Pullman"
+  - "Remove wood splinter embedded in the skin Secure and keep the arm still Soothe" → "The conflict between the Sioux nation and the United States was primarily driven"
+  - "Item 4 Quiz submitted 101826 1050 PM 115 Worksheet Part 1 First Aid Kit AMSL" → "171 The law excerpted was significant because it was the first major federal law"
+- **H4 headings changed**: 4 of 6 homepage H4 snippets differ from the 2026-12-28 snapshot (these are rotating "course code" labels tied to the same featured-document carousel, not a static site element):
+  - "ISYE 6644" → "AP US HIST APUSH"
+  - "SECD 584" → "AP US HIST APUSH"
+  - "AMSL 2010E" → "AP US HIST APUSH" (×2)
+- All other tracked fields (title, meta description, canonical, meta robots, H1, H2, H5–H6, Open Graph tags, Twitter tags, schema.org types, hreflang, mixed content) were unchanged.
+
 ## 2026-12-28
 
 - **H3 headings changed**: 4 of 10 homepage H3 snippets differ from the 2026-12-27 snapshot (these are rotating "featured document" preview blurbs, not a static site element):
