@@ -2,6 +2,18 @@
 
 Entries are only added when a tracked SEO element (title, meta description, H1/H2, canonical, meta robots, Open Graph tags, or schema.org types) actually changes. No entry = no change that day.
 
+## 2026-12-30
+
+- **H3 headings changed**: 4 of 10 homepage H3 snippets differ from the 2026-12-29 snapshot (these are rotating "featured document" preview blurbs, not a static site element):
+  - "136 The excerpt best illustrates which of the following developments in the late" → "CHE131 F25 Final Exam 1A with Answer Key V2 (1).pdf"
+  - "Scoring Guide AP U S H 6 MCQ 3 Page 38 of 104 AP US History We struck at Pullman" → "Question 89 40 A client with suspected intussusception presents with which"
+  - "The conflict between the Sioux nation and the United States was primarily driven" → "Question 43 A nurse is caring for a client with a new tracheostomy who is"
+  - "171 The law excerpted was significant because it was the first major federal law" → "A Polyuria and hypernatremia B Oliguria and hyponatremia 63 C Polyuria and"
+- **H4 headings changed**: 4 of 6 homepage H4 snippets differ from the 2026-12-29 snapshot (these are rotating "course code" labels tied to the same featured-document carousel, not a static site element):
+  - "AP US HIST APUSH" → "CHE 131"
+  - "AP US HIST APUSH" → "WGU D440" (×3)
+- All other tracked fields (title, meta description, canonical, meta robots, H1, H2, H5–H6, Open Graph tags, Twitter tags, schema.org types, hreflang, mixed content) were unchanged.
+
 ## 2026-12-29
 
 - **H3 headings changed**: 4 of 10 homepage H3 snippets differ from the 2026-12-28 snapshot (these are rotating "featured document" preview blurbs, not a static site element):
