@@ -2,6 +2,17 @@
 
 Entries are only added when a tracked SEO element (title, meta description, H1/H2, canonical, meta robots, Open Graph tags, or schema.org types) actually changes. No entry = no change that day.
 
+## 2027-01-01
+
+- **H3 headings changed**: 4 of 10 homepage H3 snippets differ from the 2026-12-31 snapshot (these are rotating "featured document" preview blurbs, not a static site element):
+  - "A patient who has had eczema for many years reports that their corticosteroid" → "27 Jane Addams began the settlement house movement with her Hull House in"
+  - "Infants with reflux are initially treated with A Histamine 2 receptor antagonist" → "Page 2 of 56 AP US History 56 The tract of land is hereby reserved and withdrawn"
+  - "2 Education when prescribing androgens to male patients includes advising that A" → "In the excerpt Sumner provided justification for the aggregation of large"
+  - "Prior to starting HCV antivirals the following laboratory tests should be" → "T J Stiles historian The First Tycoon The Epic Life of Cornelius Vanderbilt 2009"
+- **H4 headings changed**: 4 of 6 homepage H4 snippets differ from the 2026-12-31 snapshot (these are rotating "course code" labels tied to the same featured-document carousel, not a static site element):
+  - "NURS 5334" → "AP US HIST APUSH" (×4)
+- All other tracked fields (title, meta description, canonical, meta robots, H1, H2, H5–H6, Open Graph tags, Twitter tags, schema.org types, hreflang, mixed content) were unchanged.
+
 ## 2026-12-31
 
 - **H3 headings changed**: 4 of 10 homepage H3 snippets differ from the 2026-12-30 snapshot (these are rotating "featured document" preview blurbs, not a static site element):
